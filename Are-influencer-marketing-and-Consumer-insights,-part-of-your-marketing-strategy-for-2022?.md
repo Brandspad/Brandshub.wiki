@@ -1,7 +1,7 @@
-Are influencer marketing and Consumer insights, part of your marketing strategy for 2022?
-
 
 With the rise of more creative, more native-aligned platforms and spaces, brands are increasingly relying on influencers to connect with new audiences, while the growing use of AR and other new technologies also necessitates a familiarity with platforms that takes time and knowledge to maximize.
+
+Check:[https://www.brandspad.com/](https://www.brandspad.com/)
 
  
 
